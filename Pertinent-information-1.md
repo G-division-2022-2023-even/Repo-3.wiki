@@ -1,12 +1,14 @@
 # Industrial Robots
 ## Pick And Place Using Jointed Arm
 ### Introduction
+![](https://golangbot.com/content/images/2020/02/Overall-System.JPG)
 Pick and place robots enable companies to use automated solutions for lifting objects from one location and placing them at other locations.
 
 Simple tasks such as lifting objects or moving them do not require a lot of thought processes. Therefore, using human workers on these tasks can be wasteful, as the workforce can be used for other tasks that require higher mental abilities.
 
 These repetitive tasks are handled by pick and place robots. These robots are often equipped with sensors and vision systems to lift objects from moving conveyor belt.
 ### How do Pick and Place Robots Work?
+![](https://www.pwrpack.com/wp-content/uploads/2022/04/1-min.jpg)
 There are multiple designs of pick and place robots, based on the specific application for which they are used. The basic principle of most of these designs is on similar lines.
 
 These robots are typically mounted on a stable stand, and have a long arm that can reach their entire area of operation. The end of arm attachment is specialized to the type of objects the robot intends to move.
