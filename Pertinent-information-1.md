@@ -62,6 +62,8 @@ Any area that slows up production is just another bottleneck in the manufacturin
 
 This is why, pick and place robots are not just an option but a necessity in this environment. This is especially true for the food packaging industry, where there are added factors at play such as contamination by humans or preserving food integrity.
 
+https://www.pwrpack.com/what-is-a-pick-and-place-robot/
+
 
 
 
