@@ -13,9 +13,40 @@ Pick and place automation speeds up the process of picking up parts or items and
 |6.|Should the robot be portable?| yes it should be portable| Objective|
 |7.|what kind of power source it  should run ?| DC supply| Objective|
 |8.|what should be the range of robot ?| as much as possible| Objective|
-|9.|what should be the charging time ?| with in 30 minutes| Constraint|
-|10.|how can arm detect object| sensing the object| Function|
-|11.|how much time should the battery run?| minimum 10 minutes| Constraint|
-|12.|should there be indicators?| yes| Function|
-|13.|what should be the wieght of arm ?| less than 3kg| constraint|
-|14.|dimentions of machine| 2*2*2 feet| Contraint|
+|9|how can arm detect object| sensing the object| Function|
+|10.|should there be indicators?| yes| Function|
+|11.|what should be the weight of arm ?| less than 3kg| constraint|
+|12.|dimentions of machine| 2*2*2 feet| Constraint|
+
+## Clint's objectives 
+|Sl no.| Objective |
+|------|-----------|
+|1|The machine should be user friendly|
+|2|It should be semi automatic|
+|3|Machine is portable |
+|4|DC power source is used|
+
+### Problem definition version 1.1 :-
+The robotic arm must be user friendly with semi-automatically operated which is portable and working on DC supply.
+
+## Identified constraints
+|Sl no.| Objective |
+|------|-----------|
+|1|The cost is below rupees 5000|
+|2|Robotic arm must be able to lift object up to 50 to 100 grams |
+|3|the arm must pick and keep object of dimension 5*5*5 cm |
+|4|The arm weight is below 3kg|
+|5|dimension of machine is 2*2*2 feet|
+
+### Problem definition version 1.2 :-
+The machine is to be constructed below budget of rupees 5000. The robot should be able to lift object of weight upto 50 to 100 grams with object dimension of 5*5*5 cm .The machine dimension should be 2*2*2 feet and should be of weight 3kg or below.
+
+
+## Function robot should be performing 
+|Sl no.| Objective |
+|------|-----------|
+|1|the machine should sense the object it is going to pick|
+|2|There must be indication for on/off and process completion |
+
+### Problem definition version 1.3 :-
+The robotic arm must be able to sense the object it should pick and also indicate the on/off status of machine . It also indicate the process completion. 
