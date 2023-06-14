@@ -72,3 +72,16 @@ Motor selected is Tower pro MG995 at 6.6 V
 * Torque after multiplying with FOS = 0.9192 kg cm
 
 Motor selected is Nema 16 stepper motor  
+## Adapter Selection
+motor model | voltage | Stall current
+------------|---------|--------------
+Tower Pro SG 90 | 4.8 volt | 650 milliamps 
+Tower Pro SG 90 | 4.8 volt| 650 milliamps
+Tower Pro SG 5010 |4.8 volts |1200 milliamps
+Tower Pro MG 995 | 6.6 volt| 1200 milliamps
+Nema 16 | 6.6 volt| 500 milliamps
+Arduino mega 2560| 5-12 volts|100 milliamps
+Bluetooth module | 5 volt |20 milliamps
+Ultrasonic sensor | 5 volt | 8 milliamps
+Total current from 5V adapter=650mA+650mA+1200mA+100mA+20mA+8mA=2628mA
+Total current from 12V adapter=
